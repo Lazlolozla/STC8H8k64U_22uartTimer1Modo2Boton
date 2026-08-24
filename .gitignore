@@ -1,0 +1,13 @@
+*.hex
+*.ihx
+*.rel
+*.lst
+*.sym
+*.asm
+*.mem
+*.lk
+*.map
+*.rst
+*.bin
+.DS_Store
+Thumbs.db
